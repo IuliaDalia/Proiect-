@@ -110,6 +110,17 @@ python crypto_app.py encrypt --file intrare.txt --algo caesar --shift 3
 ```bash
 python crypto_app.py encrypt "Salut" --algo caesar --shift 2 --output iesire.txt
 ```
+## 🐋 Docker
+* Pentru pull: docker pull iuliadalia/crypto-tool:v1
+* Pentru a rula avem:
+* 1. Criptare Caesar: docker run -it iuliadalia/crypto-tool:v1 encrypt "Hello World" --algo caesar --shift 5
+* 2. Decriptare Caesar: docker run -it iuliadalia/crypto-tool:v1 decrypt "Mjqqt Btwqi" --algo caesar --shift 5
+* 3. Criptare Vigenere: docker run -it iuliadalia/crypto-tool:v1 encrypt "SECRET MESSAGE" --algo vigenere --key "LAMA"
+* 4. Criptare XOR: docker run -it iuliadalia/crypto-tool:v1 encrypt "Parola123" --algo xor --key "Cheie"
+* 6. Decodare Base64: docker run -it iuliadalia/crypto-tool:v1 decrypt "TWVzYWogZGUgdGVzdA==" --algo base64
+* 7. Criptare Substituție : docker run -it iuliadalia/crypto-tool:v1 encrypt "Hello" --algo substitution
+* 8. Analiza Frecvenței: docker run -it iuliadalia/crypto-tool:v1 "Text lung pentru testarea frecventei" --frequency
+* 9. Generare Cheie Sigură: docker run -it iuliadalia/crypto-tool:v1 --generate_key --length 24
 
 ---
 
